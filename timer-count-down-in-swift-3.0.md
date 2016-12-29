@@ -1,0 +1,1 @@
+![](Timer-FUNCTIONALITY-COUNT-DOWN-SWIFT-3.0/timerQuick.gif)
